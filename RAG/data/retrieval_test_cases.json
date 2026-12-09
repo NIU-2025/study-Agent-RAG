@@ -1,0 +1,26 @@
+[
+    {
+        "query": "Kubernetes 使用什么容器运行时？",
+        "doc_id": "doc_001",
+        "version_id": "doc_001_v1",
+        "relevant_chunk_ids": [
+            "doc_001_v1_chunk_001"
+        ]
+    },
+    {
+        "query": "Kubelet 如何与容器运行时通信？",
+        "doc_id": "doc_001",
+        "version_id": "doc_001_v1",
+        "relevant_chunk_ids": [
+            "doc_001_v1_chunk_002"
+        ]
+    },
+    {
+        "query": "Kubernetes 使用什么网络插件？",
+        "doc_id": "doc_001",
+        "version_id": "doc_001_v1",
+        "relevant_chunk_ids": [
+            "doc_001_v1_chunk_003"
+        ]
+    }
+]
